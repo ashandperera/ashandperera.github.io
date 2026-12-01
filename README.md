@@ -1,35 +1,42 @@
 # Ashan Perera — Portfolio
 
-A single-page personal portfolio. Plain HTML, CSS and JavaScript — no build step,
-no framework, no dependencies beyond a Google Font.
+A responsive, single-page portfolio built with plain HTML, CSS and JavaScript.
+There is no build step or framework dependency. Google Fonts are loaded remotely.
 
 ```
-index.html      markup + content
-styles.css      design tokens and all styling
-main.js         theme toggle, mobile nav, scroll spy, reveal animations
-assets/         portrait, CV, favicon
+index.html      page content, metadata and structured data
+styles.css      design tokens, components and responsive layouts
+main.js         theme toggle, mobile navigation, section tracking and reveals
+assets/         portrait, CV and favicon
 ```
 
 ## Run locally
 
-Open `index.html` in a browser. Or, for a local server:
+Open `index.html` in a browser, or start a local server from this directory:
 
 ```
 python -m http.server 8000
 ```
 
-## Deploy (all free)
+## Deploy
 
-**GitHub Pages** — push this folder to a repo named `ashandperera.github.io`,
-then Settings → Pages → Branch `main` / root. Live at
-`https://ashandperera.github.io`.
+The site is configured as a root-level static GitHub Pages site in
+`ashandperera/ashandperera.github.io`. Keep the files at the repository root;
+no build command is required. Commit and push the updated files to `main` to
+publish them at `https://ashandperera.github.io/`.
 
-**Netlify** — drag this folder onto https://app.netlify.com/drop.
+For Netlify, upload this directory. For Vercel or Cloudflare Pages, use the
+repository root as the output directory and leave the build command empty.
 
-**Vercel / Cloudflare Pages** — import the repo; no build command, output
-directory is the project root.
+## Content notes
 
-## Editing the content
+The three recommendation cards for Senal (EquityMatch), Chaminda Perera
+(S & L Autocare Center), and Akila Praveen (Solution Infinity) deliberately
+contain placeholders. Replace the placeholder text with feedback approved by
+each person; no quotations or endorsements have been fabricated.
 
-Everything is in `index.html` and reads top to bottom in page order.
-Colours live in the `:root` / `[data-theme]` blocks at the top of `styles.css`.
+The Stripe case study describes the subscription workflow at a high level.
+Add technical implementation details only when they are suitable for public
+disclosure. The project artwork is CSS-based and illustrative, not a product
+screenshot. Contact links reuse the existing email, WhatsApp, LinkedIn and
+GitHub details.
